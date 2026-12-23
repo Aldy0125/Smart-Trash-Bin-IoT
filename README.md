@@ -1,57 +1,18 @@
-# Smart Trash Bin IoT
+# Tempat sampah otomatis dengan penghitung penggunaan
 
-## Description
+Prototipe Arduino Uno ini membuka tutup tanpa perlu disentuh. Layar LCD menampilkan status, sedangkan penghitung mencatat berapa kali tempat sampah digunakan. Angka tersebut menunjukkan frekuensi penggunaan dan tidak mengukur volume sampah.
 
-This project is a smart trash bin based on Arduino Uno that can automatically open when an object is detected. It uses sensors, displays information on an LCD, and counts how many times the trash bin is used.
+## Cara kerja
 
-## Purpose / Benefits
+1. Sensor ultrasonik HC-SR04 mendeteksi tangan atau benda yang mendekat.
+2. Arduino menggerakkan motor servo untuk membuka tutup.
+3. LCD 16×2 menampilkan pesan seperti `Open` atau `Thank You`.
+4. Penghitung bertambah satu, lalu tutup kembali menutup setelah beberapa detik.
 
-This project is designed to:
+Selain Arduino, sensor, servo, dan LCD, rangkaian memerlukan resistor dan kabel penghubung. Program utama ada di `main.ino`.
 
-* Improve hygiene by minimizing direct contact with the trash bin
-* Increase convenience for users
-* Provide an automatic waste management system
-* Monitor trash usage through a counter system
-* Serve as a prototype for smart city and IoT applications
+## Rencana pengembangan
 
-## Features
+Untuk mengembangkan prototipe ini menjadi perangkat IoT, saya berencana menambahkan modul Wi-Fi ESP8266, pemantauan melalui ponsel, dan pemberitahuan saat tempat sampah penuh.
 
-* Automatic lid opening using sensor
-* LCD display for status
-* Usage counter
-* IoT-based system concept
-
-## Components
-
-* Arduino Uno
-* Ultrasonic Sensor (HC-SR04)
-* Servo Motor
-* LCD 16x2
-* Resistor
-* Jumper wires
-
-## How It Works
-
-1. Sensor detects hand or object
-2. Servo motor opens the lid
-3. LCD shows message (e.g., "Open", "Thank You")
-4. Counter increases automatically
-5. Lid closes after a few seconds
-
-## Circuit Diagram
-
-
-
-## Code
-
-See `main.ino`
-
-## Future Improvements
-
-* Add WiFi module (ESP8266)
-* Monitoring via mobile application
-* Notification when trash is full
-
-## Author
-
-Aldy Putra Manurung
+**Pembuat** — Aldy Putra Manurung
